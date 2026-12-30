@@ -1,58 +1,41 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# رقش | Raqsh — منصة الاقتباسات والقصص الأدبية
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+> **مشروع تخرج متكامل (Full-Stack Web Application)** تم تطويره ضمن معسكر **أكاديمية طويق** باستخدام إطار العمل **Laravel**.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## رابط الموقع المباشر (Live Demo)
+*(استبدلي الرابط أدناه برابط موقعك الفعلي إن وُجد)*
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+**[الدخول إلى موقع رقش مباشرة](https://github.com/raghad2034)**
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## نبذة عن المشروع
+**رقش (Raqsh)** هي منصة ويب تفاعلية لمشاركة وحفظ وأرشفة الاقتباسات والقصص الأدبية بتجربة مستخدم هادئة وأنيقة. تتيح للمستخدمين استكشاف روائع الأدباء والشعراء، التفاعل مع النصوص، وتنظيم مفضلتهم الخاصة بكل سهولة.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## أبرز المزايا (Key Features)
+- **نظام مصادقة متكامل (Authentication):** تسجيل الدخول وإنشاء حسابات جديدة للمستخدمين.
+- **إدارة الاقتباسات:** عرض، إضافة، وتصفح الاقتباسات الأدبية بتصميم جذاب.
+- **التفاعل الاجتماعي:** نظام إعجابات (Likes) وحفظ في المفضلة (Bookmarks) لكل مستخدم.
+- **مكتبة أدبية وفنية:** عرض صور ونبذ عن كبار الأدباء والفنانين (مثل محمود درويش، جبران خليل جبران، المتنبي، بدر شاكر السياب، كافكا، فريدا كاهلو، فان جوخ، ونيتشه).
+- **تجربة أجواء مخصصة:** خلفية موسيقية هادئة (Piano Audio) وواجهة متناسقة.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+---
 
-## Agentic Development
+## التقنيات المستخدمة (Tech Stack)
+- **Backend:** PHP / Laravel
+- **Frontend:** Blade Templates, HTML5, CSS3, JavaScript, Vite
+- **Database:** SQLite / SQL Migrations (`users`, `quotes`, `likes`, `bookmarks`)
+- **Deployment / Containerization:** Docker (`dockerfile`)
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+---
 
-```bash
-composer require laravel/boost --dev
+## خطوات التشغيل المحلي (Local Setup)
 
-php artisan boost:install
-```
-
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+1. **استنساخ المستودع:**
+   ```bash
+   git clone [https://github.com/raghad2034/اسم-المستودع.git](https://github.com/raghad2034/اسم-المستودع.git)
+   cd اسم-المستودع
